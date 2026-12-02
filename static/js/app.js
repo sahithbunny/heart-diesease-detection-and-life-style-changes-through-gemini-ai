@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const f=document.getElementById("health-form"),b=document.getElementById("submit-btn");if(f&&b)f.addEventListener("submit",()=>{b.disabled=true;b.textContent="Preparing your educational review…";});});
